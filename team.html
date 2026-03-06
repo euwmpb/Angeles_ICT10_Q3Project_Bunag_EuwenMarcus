@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Intramurals Team Checker</title>
+
+<link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+<script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+<style>
+
+body{
+font-family:Arial;
+background:linear-gradient(135deg,#dbeafe,#fecaca,#bbf7d0,#fef08a);
+margin:0;
+height:100vh;
+}
+
+nav{
+position:absolute;
+top:10px;
+right:20px;
+}
+
+nav a{
+margin-left:10px;
+text-decoration:none;
+font-weight:bold;
+color:black;
+}
+
+.container{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:white;
+padding:30px;
+border-radius:10px;
+width:350px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+select{
+width:80%;
+padding:8px;
+margin:8px;
+}
+
+button{
+background:black;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+#output{
+margin-top:15px;
+font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Sign Up</a>
+<a href="team.html">Team Checker</a>
+<a href="players.html">Players</a>
+</nav>
+
+<div class="container">
+
+<h2>Intramurals Team Checker</h2>
+
+<p>Registered Online?</p>
+<select id="reg">
+<option value="yes">Yes</option>
+<option value="no">No</option>
+</select>
+
+<p>Medical Clearance?</p>
+<select id="med">
+<option value="yes">Yes</option>
+<option value="no">No</option>
+</select>
+
+<p>Grade Level</p>
+<select id="grade">
+<option value="7">Grade 7</option>
+<option value="8">Grade 8</option>
+<option value="9">Grade 9</option>
+<option value="10">Grade 10</option>
+</select>
+
+<p>Section</p>
+<select id="section">
+<option value="Emerald">Emerald</option>
+<option value="Ruby">Ruby</option>
+</select>
+
+<br><br>
+
+<button onclick="check()">Check Eligibility</button>
+
+<p id="output"></p>
+
+</div>
+
+<py-script src="main.py"></py-script>
+
+</body>
+</html>

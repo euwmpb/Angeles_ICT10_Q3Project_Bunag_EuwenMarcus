@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Intramurals Sign Up</title>
+
+<link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+<script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+<style>
+
+body{
+font-family:Arial;
+background:linear-gradient(135deg,#dbeafe,#fecaca,#bbf7d0,#fef08a);
+margin:0;
+height:100vh;
+}
+
+nav{
+position:absolute;
+top:10px;
+right:20px;
+}
+
+nav a{
+margin-left:10px;
+text-decoration:none;
+font-weight:bold;
+color:black;
+}
+
+.container{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:white;
+padding:30px;
+border-radius:10px;
+width:350px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+input{
+width:85%;
+padding:10px;
+margin:10px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+button{
+width:90%;
+padding:12px;
+border:none;
+border-radius:6px;
+font-weight:bold;
+color:white;
+background:linear-gradient(90deg,#3b82f6,#ef4444,#22c55e,#facc15);
+cursor:pointer;
+}
+
+#output{
+margin-top:15px;
+font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Sign Up</a>
+<a href="team.html">Team Checker</a>
+<a href="players.html">Players</a>
+</nav>
+
+<div class="container">
+
+<h2>Create Account</h2>
+
+<p>Username</p>
+<input type="text" id="username">
+
+<p>Password</p>
+<input type="password" id="password">
+
+<br><br>
+
+<button onclick="create_account()">Sign Up</button>
+
+<p id="output"></p>
+
+</div>
+
+<py-script src="main.py"></py-script>
+
+</body>
+</html>
